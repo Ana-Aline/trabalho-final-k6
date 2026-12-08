@@ -1,0 +1,26 @@
+[
+  {
+    "category": "Computers",
+    "categoryId": 2,
+    "minPrice": 100,
+    "maxPrice": 5000
+  },
+  {
+    "category": "Smartphones",
+    "categoryId": 3,
+    "minPrice": 100,
+    "maxPrice": 5000
+  },
+  {
+    "category": "Audio",
+    "categoryId": 8,
+    "minPrice": 50,
+    "maxPrice": 3000
+  },
+  {
+    "category": "Gaming",
+    "categoryId": 4,
+    "minPrice": 50,
+    "maxPrice": 3000
+  }
+]
